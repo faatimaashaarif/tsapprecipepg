@@ -38,7 +38,7 @@ export default function Home() {
     <main className="min-h-screen bg-stone-50 p-4 md:p-12">
       <div className="max-w-6xl mx-auto">
         <header className="text-center mb-12">
-          <h1 className="text-5xl font-black text-orange-600 mb-4 tracking-tight">Virtual Recipe Page</h1>
+          <h1 className="text-5xl font-black text-orange-600 mb-4 tracking-tight">Auntie J's Online Recipe Book</h1>
           <p className="text-stone-500">Enter a meal name below to get started</p>
         </header>
 
